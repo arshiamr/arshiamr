@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Python**
 
-- 📫 How to reach me **Arshiamoradiam*3@gmail.com**
+- 📫 How to reach me **Arshiamoradiam83@gmail.com**
 
 - ⚡ Fun fact **I am a professional athlete**
 
